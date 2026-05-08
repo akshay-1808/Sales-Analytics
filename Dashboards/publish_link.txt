@@ -1,0 +1,6 @@
+https://app.fabric.microsoft.com/reportEmbed?reportId=ab49c7f2-e29d-422f-a7e2-a699eab32cd3&autoAuth=true&ctid=a2fc7ff2-d581-4d52-aa2e-7892f5cbc260
+
+
+HTML Reference
+
+<iframe title="superstore_sales_dashboards" width="1140" height="541.25" src="https://app.fabric.microsoft.com/reportEmbed?reportId=ab49c7f2-e29d-422f-a7e2-a699eab32cd3&autoAuth=true&ctid=a2fc7ff2-d581-4d52-aa2e-7892f5cbc260" frameborder="0" allowFullScreen="true"></iframe>
